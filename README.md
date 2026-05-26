@@ -1,10 +1,5 @@
 # pdfcrack
 
-
-
-
-
-
 # PDF Password Recovery on Debian
 
 This guide will help you recover your forgotten 8-character PDF password using your `100 words.txt` wordlist. Since you already have a wordlist, you can try that first before resorting to more time-consuming methods.
@@ -765,3 +760,15 @@ qpdf --encrypt NEWPASS NEWPASS 256 -- \
 ```
 
 Now `new-secure.pdf` uses strong AES-256 encryption.
+
+
+
+
+
+
+
+### MORE
+
+```
+https://github.com/vikySeeker/eaadhaar_password_cracker
+```
